@@ -73,3 +73,8 @@ subscription - continuous read
 ## Nutshell, steps to use a GraphQL API
 1. Define your types and the appropriate queries and mutations for them.
 2. Implement functions called resolvers to handle these types and their fields.
+
+## Tutorials
+[howtographql](https://www.howtographql.com/basics/0-introduction/)
+
+[graphql-ruby](https://graphql-ruby.org/guides)
