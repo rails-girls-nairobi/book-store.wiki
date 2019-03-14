@@ -24,11 +24,13 @@ In practice, a GraphQL API is organized into 3 main building blocks: `schema`, `
 An API provides an interface for an application to fetch data from a server, where that data is stored in a database.
 
 # Queries
-In a blogging application, we'd like to render titles for posts, and the last three followers of that users.
-In REST, these are three endpoints:
+In a blogging application, we'd like to render titles for posts, and the last three followers of those users.
+In REST, there are three endpoints:
+```javascript
   > user data: `users/<id>`
   > user posts:  `users/<id>/posts`
   > user followers: `users/<id>/followers`
+```
 
 Here, we'd be making three round trips to the server! What's more, we'd be returning all the fields of a user, post and a follower.
 But with GraphQL, we'll only make one request and then aggregate the results, like so:
